@@ -1,0 +1,7 @@
+.cat-tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.cat-tools input{flex:1 1 260px;min-height:46px;font-size:16px;border:2px solid var(--line);border-radius:99px;padding:8px 18px;background:var(--bg)}
+.cat-tools select{min-height:46px;font-size:16px;border:2px solid var(--line);border-radius:99px;padding:8px 14px;background:var(--bg)}
+.cat-tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;margin-bottom:18px}
+.cat-tabs button{flex:none;min-height:44px;padding:8px 16px;border:2px solid var(--line);border-radius:99px;background:transparent;font-weight:600}
+.cat-tabs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.cat-tabs small{opacity:.7;margin-left:4px}

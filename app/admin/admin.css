@@ -1,0 +1,18 @@
+.adm{display:grid;gap:20px}
+.adm-hd{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.adm h1,.adm-login h1{font-size:clamp(28px,3.4vw,40px)}
+.adm-login{max-width:420px;display:grid;gap:14px}
+.adm-card{background:var(--soft);border-radius:16px;padding:20px;display:grid;gap:10px}
+.adm-card h2{font-size:24px}
+.adm-card.warn{background:light-dark(#fff6d6,#332a0a)}
+.ok{color:#118a3a;font-weight:700;margin:0}
+.err{color:#c40018;font-weight:700;margin:0}
+.bar{height:12px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar span{display:block;height:100%;background:linear-gradient(90deg,var(--c),var(--p),var(--m));transition:width .3s}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:820px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700}
+.st{display:inline-block;padding:2px 10px;border-radius:99px;font-weight:700;font-size:13px;background:var(--line)}
+.st-approved{background:#d8f5e1;color:#0c6b2c}
+.st-rejected,.st-cancelled{background:#fde0e3;color:#a10015}
