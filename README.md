@@ -55,6 +55,12 @@ Cuando termines de cargarlas, entrá a **Deployments → Redeploy**.
 4. Entrá a `https://decografica.com.ar/admin`, tocá **Conectar Mercado Libre** y después **Importar catálogo**.
 5. Cuando termine, tocá **Publicar en la tienda**. Podés repetirlo cada vez que cambies precios o productos en Mercado Libre.
 
+### 7. Google Search Console (para aparecer en Google)
+1. Entrá a [search.google.com/search-console](https://search.google.com/search-console) y agregá una **propiedad de dominio** con `decografica.com.ar`.
+2. Google te da un registro **TXT**. En Vercel, entrá a **Settings → Domains → decografica.com.ar → DNS Records**, agregalo y volvé a Search Console a **Verificar**.
+3. En **Sitemaps**, cargá `sitemap.xml` (la dirección completa es `https://decografica.com.ar/sitemap.xml`).
+4. El mapa del sitio se actualiza solo cada vez que publicás el catálogo. Cada producto tiene datos de precio y stock que Google puede mostrar en los resultados de búsqueda.
+
 ## Cambiar datos del negocio
 Todo está en `lib/config.ts`: WhatsApp, Instagram, email, zonas y costos de envío, monto para el envío gratis, retiro y trabajos a medida.
 **Los costos de envío que trae ahora son de ejemplo.**
