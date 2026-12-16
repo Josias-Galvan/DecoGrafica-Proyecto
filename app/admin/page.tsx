@@ -43,7 +43,7 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
   const missing = [
     !process.env.MP_ACCESS_TOKEN && 'MP_ACCESS_TOKEN (Mercado Pago)',
     !redisOk && 'Upstash Redis (Storage)',
-    !process.env.BLOB_READ_WRITE_TOKEN && 'Vercel Blob (Storage)',
+    !(process.env.BLOB_READ_WRITE_TOKEN || process.env.BLOB_STORE_ID) && 'Vercel Blob (Storage)',
     !process.env.ML_CLIENT_ID && 'ML_CLIENT_ID / ML_CLIENT_SECRET (Mercado Libre)',
     !process.env.SITE_URL && 'SITE_URL (dirección de la tienda)',
   ].filter(Boolean)
